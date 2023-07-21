@@ -1,10 +1,10 @@
 # Welcome to the AirBnB-clone wiki!
 
-[Feature List](https://github.com/abramfelix1/AirBnB-clone/wiki/Feature-List)
+[Feature List](https://github.com/abramfelix1/Discord-clone/wiki/Feature-List)
 ---
-[User Stories](https://github.com/abramfelix1/AirBnB-clone/wiki/User-Stories)
+[User Stories](https://github.com/abramfelix1/Discord-clone/wiki/User-Stories)
 ---
-[Database Schema](https://github.com/abramfelix1/AirBnB-clone/wiki/Database-Schema)
+[Database Schema](https://github.com/abramfelix1/Discord-clone/wiki/Database-Schema)
 ---
 
 
