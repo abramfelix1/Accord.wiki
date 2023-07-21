@@ -51,6 +51,7 @@
 -   Message reactions
 -   Group DMs
 -   Message Searching
+-   Message Reply
 -   Custom Server Roles
 -   Explore Public Servers
 -   Server Invite Links
