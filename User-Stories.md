@@ -79,7 +79,7 @@
 ### Creating a Server
 
 * As a logged in user, I want to be able to create a server by clicking the ‘Create Server Button’ that will display a modal of options.
-*On the modal view, I can name the server and choose a server icon
+- On the modal view, I can name the server and choose a server icon
 
 
 ### Viewing Server
@@ -166,7 +166,7 @@
 
 ### Create and View Direct Messages
 
-* As a logged in user or server member, I want to be able to start conversations with other members and friends.
+*As a logged in user or server member, I want to be able to start conversations with other members and friends.
 *On the server member list, if I right click on a user, I can click on the “Message” button to start a conversation.
 
 *On my friends list, I can click on a friend to start a conversation.
