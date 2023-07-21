@@ -24,8 +24,6 @@
 
 ### Log in
 
-  
-
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 
 * When I'm on the `/login` page:
@@ -45,8 +43,6 @@
   
 
 ### Demo User
-
-  
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
 
@@ -79,13 +75,13 @@
 ### Creating a Server
 
 * As a logged in user, I want to be able to create a server by clicking the ‘Create Server Button’ that will display a modal of options.
-- On the modal view, I can name the server and choose a server icon
+  * On the modal view, I can name the server and choose a server icon
 
 
 ### Viewing Server
 
 * As a logged in user, I want to be able to view all the servers I am a member of, and when I click on a server, it will bring me to the server page.
-*When I am on the server page:
+* When I am on the server page:
 * I want to be directed to the general text channel, or the previous text channel I viewed
 * I can view all the members within the server from the “members” list.
 * I can view all the created channels.
