@@ -81,55 +81,55 @@
 ### Viewing Server
 
 * As a logged in user, I want to be able to view all the servers I am a member of, and when I click on a server, it will bring me to the server page.
-* When I am on the server page:
-* I want to be directed to the general text channel, or the previous text channel I viewed
-* I can view all the members within the server from the “members” list.
-* I can view all the created channels.
+  * When I am on the server page:
+    * I want to be directed to the general text channel, or the previous text channel I viewed
+    * I can view all the members within the server from the “members” list.
+    * I can view all the created channels.
 
 
 ### Updating a Server
 
 * As a server owner, I want to be able to edit my server by clicking on the “Server Settings” button that will bring me to the server settings page.
-* On the edit page, I should be able to change the server’s profile image and name (Roles Permissions are bonus)
-* I can also remove members from the server
+  * On the edit page, I should be able to change the server’s profile image and name (Roles Permissions are bonus)
+  * I can also remove members from the server
   
 
 
 ### Deleting a Server
 
 * As a logged in user and the owner of the server, I can delete a server by clicking on the “Delete” button on the “Server Settings” page
-* After I click the delete button, it will prompt a confirmation box to delete a server.
-* I would have to type in the server name to match the EXACT name of the server and then click “Confirm” to delete the server. 
-*I will be redirected to the friends list page.
-* If I click “Cancel”, nothing will happen and the confirmation box will close. 
-*I will still be on the “Server Settings” page.
+  * After I click the delete button, it will prompt a confirmation box to delete a server.
+  * I would have to type in the server name to match the EXACT name of the server and then click “Confirm” to delete the server. 
+    * After deleting the server, the server will not be in the server list anymore and I will be redirected to the friends list page.
+  * If I click “Cancel”, nothing will happen and the confirmation box will close. 
+* I will still be on the “Server Settings” page.
 
 ## Channels Within Servers
 
 ### Create a Server Channel
 
 * As a server owner, I want to be able to create a channel by clicking on the “Create Channel” button on the channel tab or in the right click menu.
-* I want to be able to name the channel
-* I want to be able to choose whether the channel is a voice or text chat.
+  * I want to be able to name the channel
+  * I want to be able to choose whether the channel is a voice or text chat.
 
 ### Viewing Server Channels
 
 * As a server member, when clicking on a text channel, I am able to see the channel’s message history.
-* In the text channel, messages are displayed alongside the user’s profile image, name, and timestamp of the message creation/edit date
+  * In the text channel, messages are displayed alongside the user’s profile image, name, and timestamp of the message creation/edit date
 
 * As a server member, when clicking on the voice channel, I can join the channel and see a list of members in the voice chat.
-* When I click on the voice channel, I am able to join and see my name and profile image in the list of users in the channel.
+  * When I click on the voice channel, I am able to join and see my name and profile image in the list of users in the channel.
 
 ### Edit a Server Channel
 
 * As a server owner, when I right click or hover over a channel, I can click on the “Edit Channel” button that will bring me to the channel settings page,
-	* On the channel settings page, I can change the channel Name and Description
-	* After Editing a channel, I can press the “Escape button” to leave the page
+  * On the channel settings page, I can change the channel Name and Description
+  * After Editing a channel, I can press the “Escape button” to leave the page
 
 
 ### Delete a Server Channel
 * As a server owner, when I right click or hover over a channel, I can click on the “Delete Channel” button that will display a confirmation modal.
-* Clicking “Delete Channel” will remove the channel from the channel list and close the modal
+  * Clicking “Delete Channel” will remove the channel from the channel list and close the modal
 
 ## Live Chat
 
@@ -148,21 +148,21 @@
 ### Update Live Chat
 
 * As a logged in user or server member, when I hover over  or right click my message, I can edit my message by pressing the “Edit Message” button.
-*When in Edit mode, my original message is displayed in the textbox, where I can easily make changes to it. 
-	*I am able to save or cancel the changes by pressing the respective buttons.
+  * When in Edit mode, my original message is displayed in the textbox, where I can easily make changes to it. 
+  * I am able to save or cancel the changes by pressing the respective buttons.
 
 ### Deleting Live Chat
 
-*As a logged in user or server member, when I hover over or right click my message, I can delete my message by pressing the “Delete Message” button.
-	*Pressing the button will open up a confirmation box to either delete or cancel the action.
+* As a logged in user or server member, when I hover over or right click my message, I can delete my message by pressing the “Delete Message” button.
+  * Pressing the button will open up a confirmation box to either delete or cancel the action.
 
-*As a logged in user, I can leave a voice chat by pressing the “Disconnect” button.
+* As a logged in user, I can leave a voice chat by pressing the “Disconnect” button.
 
 ## Direct Messaging
 
 ### Create and View Direct Messages
 
-*As a logged in user or server member, I want to be able to start conversations with other members and friends.
-*On the server member list, if I right click on a user, I can click on the “Message” button to start a conversation.
+* As a logged in user or server member, I want to be able to start conversations with other members and friends.
+  * On the server member list, if I right click on a user, I can click on the “Message” button to start a conversation.
 
-*On my friends list, I can click on a friend to start a conversation.
+  * On my friends list, I can click on a friend to start a conversation.
