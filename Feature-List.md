@@ -50,7 +50,7 @@
 -   Emojis & GIFs
 -   Message reactions
 -   Group DMs
--   Games
+-   Message Searching
 -   Custom Server Roles
 -   Explore Public Servers
 -   Server Invite Links
