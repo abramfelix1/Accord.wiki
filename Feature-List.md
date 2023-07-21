@@ -55,3 +55,4 @@
 -   Explore Public Servers
 -   Server Invite Links
 -   Sound Effects
+-   Edit Profile Page
