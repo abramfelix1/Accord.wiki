@@ -5,5 +5,6 @@
 [User Stories](https://github.com/abramfelix1/AirBnB-clone/wiki/User-Stories)
 ---
 [Database Schema](https://github.com/abramfelix1/AirBnB-clone/wiki/Database-Schema)
+---
 
 
