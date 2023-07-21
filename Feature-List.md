@@ -1,1 +1,57 @@
-a
+# MVP List
+
+[NAME PLACEHOLDER], a Discord clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda.
+
+## 1. New account creation, log in, log out, and guest/demo login
+
+-   Users can sign up, log in, and log out.
+-   Users can use a demo log in to try the site.
+-   Users can't use certain features without logging in (like Discord and Discord posts).
+-   Logged in users are directed to their profile page which displays their Discord.
+-   Logged out users are directed to a page displaying several recent Discord.
+
+## 2. Servers
+
+### General
+-   Logged in users can join and create servers.
+
+### Owners
+-   Server owners can edit and delete their own servers.
+-   Server owners can remove members.
+
+### Members
+-   Server members can interact and view server channels.
+-   Server members can leave servers.
+
+## 3. Channels within servers
+
+### Owners
+-   Server owner can create, edit, and delete channels.
+-   Server owner can delete messages in channels.
+
+### Members
+-   Server members can view, create, edit, and delete messages to the channel.
+
+## 4. Live Chat
+
+-   Logged In can view, create, edit, delete messages in real time.
+-   Logged In users can access Voice chat
+
+## 5. Direct Messaging
+
+-   Friends can only direct message each other.
+-   Server mutuals can only direct message each other.
+-   Friend request suggestion pops up when messaging stranger.
+-   Users can view, create, edit, delete direct messages.
+
+## 6. Bonus Features
+
+-   Camera / Screen Share
+-   Emojis & GIFs
+-   Message reactions
+-   Group DMs
+-   Games
+-   Custom Server Roles
+-   Explore Public Servers
+-   Server Invite Links
+-   Sound Effects
