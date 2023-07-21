@@ -1,4 +1,4 @@
-# Welcome to the AirBnB-clone wiki!
+# Welcome to the Discord-clone wiki!
 
 [Feature List](https://github.com/abramfelix1/Discord-clone/wiki/Feature-List)
 ---
