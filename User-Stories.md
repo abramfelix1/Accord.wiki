@@ -81,7 +81,7 @@
   * I would have to type in the server name to match the EXACT name of the server and then click “Confirm” to delete the server. 
     * After deleting the server, the server will not be in the server list anymore and I will be redirected to the friends list page.
   * If I click “Cancel”, nothing will happen and the confirmation box will close. 
-* I will still be on the “Server Settings” page.
+    * I will still be on the “Server Settings” page.
 
 ## Channels Within Servers
 
