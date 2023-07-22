@@ -18,6 +18,7 @@
 -   Server owners can remove members.
 -   Server members can interact and view server channels.
 -   Server members can leave servers.
+-   Server members and owners can see their servers in the server navigation
 
 ## 3. Channels within servers
 
