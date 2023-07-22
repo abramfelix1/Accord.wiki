@@ -12,24 +12,16 @@
 
 ## 2. Servers
 
-### General
 -   Logged in users can join and create servers.
-
-### Owners
 -   Server owners can edit and delete their own servers.
 -   Server owners can remove members.
-
-### Members
 -   Server members can interact and view server channels.
 -   Server members can leave servers.
 
 ## 3. Channels within servers
 
-### Owners
 -   Server owner can create, edit, and delete channels.
 -   Server owner can delete messages in channels.
-
-### Members
 -   Server members can view, create, edit, and delete messages to the channel.
 
 ## 4. Live Chat
