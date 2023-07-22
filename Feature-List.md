@@ -33,7 +33,6 @@
 
 ## 5. Direct Messaging
 
--   Friends can only direct message each other.
 -   Server Mutuals can only direct message each other.
 -   Users can view, create, edit, delete direct messages.
 
