@@ -18,28 +18,30 @@
 -   Server owners can remove members.
 -   Server members can interact and view server channels.
 -   Server members can leave servers.
--   Server members and owners can see their servers in the server navigation
+-   Server members and owners can see their servers in the server navigation.
 
 ## 3. Channels within servers
 
 -   Server owner can create, edit, and delete channels.
 -   Server owner can delete messages in channels.
--   Server members can view, create, edit, and delete messages to the channel.
+-   Server members can view all messages.
+-   Server members can create, edit, and delete their own messages to the channel.
 
 ## 4. Live Chat
 
--   Logged In can view, create, edit, delete messages in real time.
--   Logged In users can access Voice chat
+-   Logged In Users can send and receive in real time.
 
 ## 5. Direct Messaging
 
 -   Friends can only direct message each other.
--   Server mutuals can only direct message each other.
--   Friend request suggestion pops up when messaging stranger.
+-   Server Mutuals can only direct message each other.
 -   Users can view, create, edit, delete direct messages.
 
 ## 6. Bonus Features
 
+-   Friends
+-   Friend request suggestion pops up when messaging stranger.
+-   Voice chat
 -   Camera / Screen Share
 -   Emojis & GIFs
 -   Message reactions
