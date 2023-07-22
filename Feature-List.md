@@ -6,9 +6,9 @@
 
 -   Users can sign up, log in, and log out.
 -   Users can use a demo log in to try the site.
--   Users can't use certain features without logging in (like Discord and Discord posts).
--   Logged in users are directed to their profile page which displays their Discord.
--   Logged out users are directed to a page displaying several recent Discord.
+-   Users can't use the application without being logged in
+-   Logged in users are able to join servers, send messages, and voice chat
+-   Logged out will be taken to hero page
 
 ## 2. Servers
 
