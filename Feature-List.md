@@ -29,7 +29,7 @@
 
 ## 4. Live Chat
 
--   Logged In Users can send and receive messages in real time.
+-   Logged In Users can send and receive messages in specific channels in real time.
 
 ## 5. Direct Messaging
 
