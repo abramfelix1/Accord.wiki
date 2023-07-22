@@ -13,6 +13,7 @@
 ## 2. Servers
 
 -   Logged in users can join and create servers.
+-   Logged in users can find servers in the explore servers page.
 -   Server owners can edit and delete their own servers.
 -   Server owners can remove members.
 -   Server members can interact and view server channels.
