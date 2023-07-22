@@ -6,9 +6,9 @@
 
 -   Users can sign up, log in, and log out.
 -   Users can use a demo log in to try the site.
--   Users can't use the application without being logged in
--   Logged in users are able to join servers, send messages, and voice chat
--   Logged out will be taken to hero page
+-   Users can't use the application without being logged in.
+-   Logged in users are able to join servers, send messages, and voice chat.
+-   Logged out will be taken to landing page.
 
 ## 2. Servers
 
