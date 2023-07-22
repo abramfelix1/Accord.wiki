@@ -1,4 +1,4 @@
-# Welcome to the Discord-clone wiki!
+# Welcome to the Accord wiki!
 
 [Feature List](https://github.com/abramfelix1/Discord-clone/wiki/Feature-List)
 ---
