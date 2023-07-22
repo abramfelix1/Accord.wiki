@@ -12,7 +12,7 @@
 
 * I would like the website to log me in upon successful completion of the sign-up form.
 
-* So that I can seamlessly access the site's functionality
+  * So that I can seamlessly access the site's functionality
 
 * When I enter invalid data on the sign-up form:
 
