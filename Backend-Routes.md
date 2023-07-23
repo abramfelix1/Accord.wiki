@@ -1,5 +1,4 @@
 ## AUTHENTICATION
----
 
 ### GET THE CURRENT USER
 * Method: "GET"
@@ -18,7 +17,7 @@
 * URL: “/current”
 
 ## SERVERS
----
+
 
 Returns all servers
 
@@ -55,7 +54,7 @@ Deletes an existing server
 * URL: “/servers/<int: id>”
 
 ## CHANNELS
----
+
 
 ### GET ALL SERVER CHANNELS
 
@@ -93,7 +92,7 @@ Deletes an existing server channel
 * URL: “/server-channels/<int: id>”
 
 LIVE CHAT (Chat Rooms)
----
+
 
 ### GET A LIVE CHAT BY CHANNEL ID
 
@@ -111,7 +110,7 @@ Creates and returns a live chat
 * URL: “/live-chats”
 
 ## DIRECT MESSAGES
----
+
 
 ### GET All DIRECT MESSAGES
 
