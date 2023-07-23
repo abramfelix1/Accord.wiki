@@ -6,5 +6,6 @@
 ---
 [Database Schema](https://github.com/abramfelix1/Discord-clone/wiki/Database-Schema)
 ---
-
+[Backend Routes](https://github.com/abramfelix1/Discord-clone/wiki/Backend-Routes)
+---
 
