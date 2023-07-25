@@ -20,7 +20,7 @@
 
 [Backend Routes](https://github.com/abramfelix1/Discord-clone/wiki/Backend-Routes)
 
-> All API Routes that is used to interact with the database in the backend with expected response, as well as error responses.
+> All API Routes that is used to interact with the database in the backend
 
 ***
 
