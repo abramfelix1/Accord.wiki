@@ -19,11 +19,12 @@
 ## SERVERS
 
 
+### GET ALL SERVERS
+
 Returns all servers
 
-### GET ALL SERVERS
-Method: “GET”
-URL: “/servers”
+* Method: “GET”
+* URL: “/servers”
 
 ### GET DETAILS OF A SERVER SPECIFIED  BY ITS ID
 
