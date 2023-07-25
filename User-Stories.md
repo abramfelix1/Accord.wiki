@@ -94,7 +94,6 @@
 * As a server owner, I want to be able to create a channel by clicking on the “Create Channel” button on the channel tab or in the right click menu.
   * When I am on the "Create Channel" modal:
     * I want to be able to name the channel.
-    * I want to be able to choose whether the channel is a voice or text chat.
 
 ### Viewing Server Channels
 
