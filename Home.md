@@ -2,7 +2,7 @@
 
 [Feature List](https://github.com/abramfelix1/Discord-clone/wiki/Feature-List)
 
-> Feature document outlining 2 MVP feature as well as any additional features
+> Feature document outlining 4 MVP feature as well as any additional features
 
 ***
 
