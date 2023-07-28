@@ -100,7 +100,7 @@ LIVE CHAT (Chat Rooms)
 Returns a live chat by channel Id
 
 * Method: “GET”
-* URL: “/live-chats”
+* URL: “/chats”
 
 
 ### CREATE A LIVE CHAT
@@ -108,7 +108,7 @@ Returns a live chat by channel Id
 Creates and returns a live chat
 
 * Method: “POST”
-* URL: “/live-chats”
+* URL: “/chats”
 
 ## DIRECT MESSAGES
 
@@ -118,21 +118,21 @@ Creates and returns a live chat
 Returns direct messages
 
 * Method: “GET”
-* URL: “/direct-messages”
+* URL: “/messages”
 
 ### GET A DIRECT MESSAGE BY ITS ID
 
 Returns the details of a message by its ID
 
 * Method: “GET”
-* URL: “/direct-messages/<int: id>”
+* URL: “/messages/<int: id>”
 
 ### CREATE A DIRECT MESSAGE
 
 Creates and returns a direct message
 
 * Method: “POST”
-* URL: “/direct-messages”
+* URL: “/messages”
 
 
 ### DELETE A DIRECT MESSAGE
@@ -140,4 +140,4 @@ Creates and returns a direct message
 Deletes an existing direct message
 
 * Method: “DELETE”
-* URL: “/direct-messages/<int:id>”
+* URL: “/messages/<int:id>”
