@@ -31,7 +31,7 @@ Returns all servers
 Returns all servers by user ID
 
 * Method: “GET”
-* URL: “api/users/<int:id>/servers”
+* URL: “api/users/servers”
 
 ### GET DETAILS OF A SERVER SPECIFIED BY ITS ID
 
