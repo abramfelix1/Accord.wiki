@@ -2,19 +2,19 @@
 
 ### GET THE CURRENT USER
 * Method: "GET"
-* URL: "/current"
+* URL: "api/auth"
 
 ### LOGIN A USER
 * Method: "POST"
-* URL: "/current"
+* URL: "api/auth/login"
 
 ### SIGNUP A USER
 * Method: "POST"
-* URL: "/users"
+* URL: "api/auth/signup"
 
 ### LOG OUT A USER
 * Method: ”DELETE”
-* URL: “/current”
+* URL: “api/auth/logout”
 
 ## SERVERS
 
@@ -24,35 +24,35 @@
 Returns all servers
 
 * Method: “GET”
-* URL: “/servers”
+* URL: “api/servers”
 
 ### GET DETAILS OF A SERVER SPECIFIED  BY ITS ID
 
 Returns the details of a server by its ID
 
 * Method: “GET”
-* URL: “/servers/<int: id>”
+* URL: “api/servers/<int: id>”
 
 ### CREATE A SERVER
 
 Creates and returns a new server
 
 * Method: “POST”
-* URL: “/servers”
+* URL: “api/servers”
 
 ### EDIT A SERVER
 
 Updates and returns an existing server
 
 * Method: “PUT”
-* URL: “/servers/<int: id>”
+* URL: “api/servers/<int: id>”
 
 ### DELETE A SERVER
 
 Deletes an existing server
 
 * Method: “DELETE”
-* URL: “/servers/<int: id>”
+* URL: “api/servers/<int: id>”
 
 ## CHANNELS
 
@@ -62,35 +62,35 @@ Deletes an existing server
 Returns all server’s channels
 
 * Method: “GET”
-* URL: “/channels”
+* URL: “api/channels”
 
 ### GET A SERVER CHANNEL DETAILS BY ITS ID
 
 Returns the details of a channel by its ID
 
 * Method: “GET”
-* URL: “/server-channels/<int: id>”
+* URL: “api/server-channels/<int: id>”
 
 ### CREATE A SERVER CHANNEL
 
 Creates and returns a new server channel
 
 * Method: “POST”
-* URL: “/channels”
+* URL: “api/channels”
 
 ### EDIT A SERVER CHANNEL
 
 Updates and returns an existing server channel
 
 * Method: “PUT”
-* URL: “/channels/<int: id>”
+* URL: “api/channels/<int: id>”
 
 ### DELETE A SERVER CHANNEL
 
 Deletes an existing server channel
 
 * Method: “DELETE”
-* URL: “/channels/<int: id>”
+* URL: “api/channels/<int: id>”
 
 LIVE CHAT (Chat Rooms)
 
@@ -100,7 +100,7 @@ LIVE CHAT (Chat Rooms)
 Returns a live chat by channel Id
 
 * Method: “GET”
-* URL: “/chats”
+* URL: “api/chats”
 
 
 ### CREATE A LIVE CHAT
@@ -108,7 +108,7 @@ Returns a live chat by channel Id
 Creates and returns a live chat
 
 * Method: “POST”
-* URL: “/chats”
+* URL: “api/chats”
 
 ## DIRECT MESSAGES
 
@@ -118,21 +118,21 @@ Creates and returns a live chat
 Returns direct messages
 
 * Method: “GET”
-* URL: “/messages”
+* URL: “api/messages”
 
 ### GET A DIRECT MESSAGE BY ITS ID
 
 Returns the details of a message by its ID
 
 * Method: “GET”
-* URL: “/messages/<int: id>”
+* URL: “api/messages/<int: id>”
 
 ### CREATE A DIRECT MESSAGE
 
 Creates and returns a direct message
 
 * Method: “POST”
-* URL: “/messages”
+* URL: “api/messages”
 
 
 ### DELETE A DIRECT MESSAGE
@@ -140,4 +140,4 @@ Creates and returns a direct message
 Deletes an existing direct message
 
 * Method: “DELETE”
-* URL: “/messages/<int:id>”
+* URL: “api/messages/<int:id>”
