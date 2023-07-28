@@ -31,7 +31,7 @@ Returns all servers
 Returns the details of a server by its ID
 
 * Method: “GET”
-* URL: “api/servers/<int: id>”
+* URL: “api/servers/<int:id>”
 
 ### CREATE A SERVER
 
@@ -45,7 +45,7 @@ Creates and returns a new server
 Updates and returns an existing server
 
 * Method: “PUT”
-* URL: “api/servers/<int: id>”
+* URL: “api/servers/<int:id>”
 
 ### DELETE A SERVER
 
@@ -83,14 +83,14 @@ Creates and returns a new server channel
 Updates and returns an existing server channel
 
 * Method: “PUT”
-* URL: “api/server/<int:id>/channels/<int: id>”
+* URL: “api/server/<int:id>/channels/<int:id>”
 
 ### DELETE A SERVER CHANNEL
 
 Deletes an existing server channel
 
 * Method: “DELETE”
-* URL: “api/server/<int:id>/channels/<int: id>”
+* URL: “api/server/<int:id>/channels/<int:id>”
 
 LIVE CHAT (Chat Rooms)
 
