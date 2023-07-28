@@ -64,7 +64,7 @@ Deletes an existing server
 ## CHANNELS
 
 
-### GET ALL SERVER CHANNELS BY SEVER ID
+### GET ALL SERVER CHANNELS BY SERVER ID
 
 Returns all server’s channels
 
@@ -107,7 +107,7 @@ LIVE CHAT (Chat Rooms)
 Returns a live chat by channel Id
 
 * Method: “GET”
-* URL: “api/chats”
+* URL: “api/channels/<int:id>/chats”
 
 
 ### CREATE A LIVE CHAT
@@ -115,7 +115,7 @@ Returns a live chat by channel Id
 Creates and returns a live chat
 
 * Method: “POST”
-* URL: “api/chats”
+* URL: “api/channels/<int:id>/chats”
 
 ## DIRECT MESSAGES
 
