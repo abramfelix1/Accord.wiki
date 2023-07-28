@@ -26,7 +26,14 @@ Returns all servers
 * Method: “GET”
 * URL: “api/servers”
 
-### GET DETAILS OF A SERVER SPECIFIED  BY ITS ID
+### GET ALL SERVERS OF A USER
+
+Returns all servers by user ID
+
+* Method: “GET”
+* URL: “api/servers/<int:id>/user/<int:id>”
+
+### GET DETAILS OF A SERVER SPECIFIED BY ITS ID
 
 Returns the details of a server by its ID
 
