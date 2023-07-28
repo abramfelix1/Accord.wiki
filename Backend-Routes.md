@@ -57,40 +57,40 @@ Deletes an existing server
 ## CHANNELS
 
 
-### GET ALL SERVER CHANNELS
+### GET ALL SERVER CHANNELS BY SEVER ID
 
 Returns all server’s channels
 
 * Method: “GET”
-* URL: “api/channels”
+* URL: “api/server/<int:id>/channels”
 
 ### GET A SERVER CHANNEL DETAILS BY ITS ID
 
 Returns the details of a channel by its ID
 
 * Method: “GET”
-* URL: “api/server-channels/<int: id>”
+* URL: “api/server/<int:id>/channels/<int:id>”
 
 ### CREATE A SERVER CHANNEL
 
 Creates and returns a new server channel
 
 * Method: “POST”
-* URL: “api/channels”
+* URL: “api/server/<int:id>/channels”
 
 ### EDIT A SERVER CHANNEL
 
 Updates and returns an existing server channel
 
 * Method: “PUT”
-* URL: “api/channels/<int: id>”
+* URL: “api/server/<int:id>/channels/<int: id>”
 
 ### DELETE A SERVER CHANNEL
 
 Deletes an existing server channel
 
 * Method: “DELETE”
-* URL: “api/channels/<int: id>”
+* URL: “api/server/<int:id>/channels/<int: id>”
 
 LIVE CHAT (Chat Rooms)
 
