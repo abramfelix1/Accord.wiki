@@ -99,7 +99,7 @@ Deletes an existing server channel
 * Method: “DELETE”
 * URL: “api/channels/<int:id>”
 
-LIVE CHAT (Chat Rooms)
+##LIVE CHAT (Chat Rooms)
 
 
 ### GET A LIVE CHAT BY CHANNEL ID
@@ -107,7 +107,7 @@ LIVE CHAT (Chat Rooms)
 Returns a live chat by channel Id
 
 * Method: “GET”
-* URL: “api/channels/<int:id>/chats”
+* URL: “api/channels/<int:id>/messages”
 
 
 ### CREATE A LIVE CHAT
@@ -115,7 +115,7 @@ Returns a live chat by channel Id
 Creates and returns a live chat
 
 * Method: “POST”
-* URL: “api/channels/<int:id>/chats”
+* URL: “api/channels/<int:id>/messages”
 
 ## DIRECT MESSAGES
 
@@ -139,7 +139,7 @@ Returns the details of a message by its ID
 Creates and returns a direct message
 
 * Method: “POST”
-* URL: “api/messages”
+* URL: “api/channels/<int:id>/messages”
 
 
 ### DELETE A DIRECT MESSAGE
