@@ -99,7 +99,7 @@ Deletes an existing server channel
 * Method: “DELETE”
 * URL: “api/channels/<int:id>”
 
-##LIVE CHAT (Chat Rooms)
+## LIVE CHAT (Chat Rooms)
 
 
 ### GET A LIVE CHAT BY CHANNEL ID
