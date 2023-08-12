@@ -59,7 +59,7 @@ Updates and returns an existing server
 Deletes an existing server
 
 * Method: “DELETE”
-* URL: “api/servers/<int: id>”
+* URL: “api/servers/<int:id>”
 
 ## CHANNELS
 
@@ -125,7 +125,7 @@ Creates and returns a live chat
 Returns direct messages
 
 * Method: “GET”
-* URL: “api/messages”
+* URL: “api/channels/<channelID>/messages”
 
 ### GET A DIRECT MESSAGE BY ITS ID
 
