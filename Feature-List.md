@@ -34,17 +34,5 @@
 ## 6. Bonus Features
 
 -   AWS
--   Friends
--   Friend request suggestion pops up when messaging stranger.
--   Voice chat
--   Camera / Screen Share
--   Emojis & GIFs
--   Message reactions
--   Group DMs
--   Message Searching
--   Message Reply
--   Custom Server Roles
 -   Explore Public Servers
--   Server Invite Links
--   Sound Effects
 -   Edit Profile Page
