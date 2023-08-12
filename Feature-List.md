@@ -33,6 +33,7 @@
 
 ## 6. Bonus Features
 
+-   AWS
 -   Friends
 -   Friend request suggestion pops up when messaging stranger.
 -   Voice chat
