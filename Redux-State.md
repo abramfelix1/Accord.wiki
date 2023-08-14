@@ -1,4 +1,5 @@
-`state = {
+```javascript
+state = {
   // User session details
   session: {
     user: {
@@ -24,4 +25,5 @@
       }
     }
   }
-};`
+};
+```
