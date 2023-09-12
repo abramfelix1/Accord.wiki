@@ -1,1 +1,1 @@
-![Screenshot_22](https://github.com/abramfelix1/Accord/assets/62622410/51be6119-9041-4675-8d3c-bbd52313da2f)
+![Screenshot_21](https://github.com/abramfelix1/Accord/assets/62622410/d8bc596d-d111-4169-90bc-5294bbad861e)
